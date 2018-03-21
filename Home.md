@@ -1,1 +1,1 @@
-Welcome to the CMS wiki!
+Welcome to the MMS wiki!
