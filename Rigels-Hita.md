@@ -1,3 +1,7 @@
+# Week 4
+* During our third meeting we discussed about our assignemt, which is "Requirements Specification Draft"
+* I was tasked by the team leader to work on Product context,User characteristics,Assumptions,Constraints & Dependencies.
+* I have also been working on the organization of the database
 # Week 3
 * During this week's meeting we had a discussion on our next steps
 * I was tasked to gather information on how a Clinic works 
