@@ -1,7 +1,6 @@
-**# Welcome to the Jaser Sokoli wiki!**
+#  Welcome to the Jaser Sokoli wiki!
 
-
-_## Week 3 _
+**Week 3 **
 
 * I seperated the work for my team members.
 * Worked on the third chapter of Draft1 requirements
@@ -11,7 +10,7 @@ _## Week 3 _
 
 ***
 
-_## Week 2 _
+** Week 2 **
 
 * Discussed several things with the members of the project
 * We choose a topic for our project "Medical Management Systems"(Alvi Lika's idea)
