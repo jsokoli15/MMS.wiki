@@ -1,5 +1,43 @@
-# Welcome to the MMS wiki!
+# **Welcome to the MMS wiki!**
+
+_## Week 3 (28/3/2018 - 3/4/2018)_
+
+This week we seperated our tasks because we finished our research phase. 
+We also did the requirements draft 1 paper all together .
+_**Product/Service Description : **_
+* Alvi Lika
+* Kris Ferko
+* Rigels Hita
+_**Requirements : **_
+* Jaser Sokoli
+* Neritan Hoxha
+* Ibrahim Pisha
+We also completed our plan about what programs are we going to use to finish our project. 
+Jaseri wrote the meeting report3.
+Neritani did the interview with the representative of medical clinic of Elbasan.
+We sheduled the next group meeting.
 
 
 
-This week we discussed several ideas for medium and large scale management systems and what are we going to do in general because some team members were added. All the team members have had their ideas and we are processing them. We are disscussing about our weak and strong points so we can relate them to the project. Everyone is doing their research in this week. 
+***
+
+
+
+_## Week 2 (21/3/2018 - 27/3/2018)_
+
+This week we discussed about a lot of things about our project. Each member of the group entered the research phase .
+We started becoming familiar with github .Also we planned our next meeting .
+Jaseri wrote the meeting report2.
+We sheduled a meeting with representative of medical clinic of Elbasan.
+
+
+
+***
+
+
+
+_## Week 1 (13/3/2018 - 20/3/2018)_
+
+This week we discussed about several ideas for medium and large scale management systems and what are we going to do in general because some team members were added. All the team members have their ideas but the best were from Alvi which proposed a medical menagement system and the other from Jaser which proposed a Parking System. After a lot discussion we decidet to choose the medical menagement system project.
+Jaser was choosen as team leader.
+Jaseri wrote the meeting report1.
