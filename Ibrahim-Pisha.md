@@ -1,4 +1,10 @@
-# Week3
+# Week 4
+* We had a meeting to discuss further ideas and assign tasks
+* I worked with CSS,HTML and JS to see what can we use from their technologies to our programs
+* I researched a lot of templates in Bootstrap.
+* Also worked with database entities
+* Finished the fourth meeting report
+# Week 3
 * I worked front end in our MMS project
 * Worked on third chapter Requirements
 # Week 2
