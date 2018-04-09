@@ -1,5 +1,13 @@
 #  Welcome to the Jaser Sokoli wiki!
 
+## Week 4 
+* I seperated the work for my team members
+* I worked with CSS,HTML and JS to see what can we use from their technologies to our programs
+* I researched a lot of templates in Bootstrap.
+* Also worked with database entities  
+
+***
+
 ## Week 3
 
 * I seperated the work for my team members.
