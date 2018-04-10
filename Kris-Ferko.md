@@ -1,3 +1,8 @@
+# Week 4
+* I worked with UI and contributed on UI interface allowing more space for other members to work
+* I also looked on the internet for templates we could use for the UI so we can use them later
+* Another branch I worked are database entities and identification of them
+* I also looked for consultant online,help,advice and gathered extra information
 # week 3
 * I worked front end in our MMS project
 * Worked on requirements template, exactly on second chapter
