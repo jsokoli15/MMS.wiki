@@ -12,6 +12,7 @@ We also did the requirements draft 1 paper all together .
 * Jaser Sokoli
 * Neritan Hoxha
 * Ibrahim Pisha
+
 We also completed our plan about what programs are we going to use to finish our project. 
 Jaseri wrote the meeting report3.
 Neritani did the interview with the representative of medical clinic of Elbasan.
