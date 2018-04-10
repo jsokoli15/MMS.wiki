@@ -1,3 +1,9 @@
+# Week 5
+* During our fourth  meeting we held a discussion on this week's requirements
+* The team leader assigned me the task of drawing sketches & to contact someone who had valuable information regarding our project
+* I contacted an assiociate of my friend that works in a polyclinic in Tirana . He gave me some 'inside' information on how things work there
+* I also started working on sketches of  patient & doctor pages. I considered funcitonal requirements & some of the user scenarios
+
 # Week 4
 * During our third meeting we discussed about our assignemt, which is "Requirements Specification Draft"
 * I was tasked by the team leader to work on Product context,User characteristics,Assumptions,Constraints & Dependencies.
