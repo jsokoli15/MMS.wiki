@@ -1,12 +1,20 @@
 # Week 4
 * We had a meeting to discuss further ideas and assign tasks
-* I worked with CSS,HTML and JS to see what can we use from their technologies to our programs
+* We worked on sketches
 * I researched a lot of templates in Bootstrap.
 * Also worked with database entities
 * Finished the fourth meeting report
+
 # Week 3
 * I worked front end in our MMS project
 * Worked on third chapter Requirements
+* User Interface Requirements:
+   * Different screen resolutions  and apperance based on devices
+   * Receive native push notifications in real time
+   * Sliding navigation drawer for the product
+   * Static navigation drawer for the web page
+   * Responsive simple design 
+
 # Week 2
 * Discussed several things with the members of the project
 * We choose a topic "Medical Management Systems"(by Alvi)
