@@ -1,5 +1,15 @@
 #  Welcome to the Jaser Sokoli wiki!
 
+## Week 5
+* I seperated the work for my team members
+* I worked with User Scenarios (tables) on chapter 4 of the draft
+* I did the meeting report 5
+* Also managed the MMS project at Github 
+
+
+***
+
+
 ## Week 4 
 * I seperated the work for my team members
 * I worked with CSS,HTML and JS to see what can we use from their technologies to our programs
