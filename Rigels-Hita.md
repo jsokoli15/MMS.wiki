@@ -1,3 +1,8 @@
+# Week 6
+* During this week's meeting we discussed our next steps
+* I was tasked by the team leader to work on Chapter Reduction & Mistake Correction.
+* I had to revise and make some exigent changes on the first draft of requirements specification.
+* I also revised User Scenarios, Use Cases & Use Diagrams.
 # Week 5
 * During our fourth  meeting we held a discussion on this week's requirements
 * The team leader assigned me the task of drawing sketches & to contact someone who had valuable information regarding our project
