@@ -1,5 +1,29 @@
 # **Welcome to the MMS wiki!**
 
+_## Week 5 (11/4/2018 - 17/4/2018)_
+
+This week we seperated our tasks because we had to submit chapter 4 of the final draft.
+* User Scenarios (tables) was done by Jaser Sokoli
+* User Scenarios should was done by Alvi Lika
+* User Cases was done by Neritan Hoxha and Kris Ferko
+* User Diagram should was done by Ibrahim Pisha
+* Chapter Reduction, work managment and mistake Correction was done by Rigles Hita
+
+
+***
+
+
+_## Week 4 (4/4/2018 - 10/4/2018)_
+
+This Start making the program database using  some sketches about program UI.
+The type of database should be MySQL 
+For UI we should make use of Bootstrap
+As we shall use raw Php then we shoud follow the object oriented programing approach meaning the usage of classes to represent the core entities of the project .
+
+
+***
+
+
 _## Week 3 (28/3/2018 - 3/4/2018)_
 
 This week we seperated our tasks because we finished our research phase. 
