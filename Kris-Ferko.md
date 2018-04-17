@@ -1,3 +1,7 @@
+# Week 5
+* Today we gathered and discused about the chapter 4 of the final document that we have to submit
+* I was assigned to complete the third part of the chapter: user cases
+* Researching for more information about the user cases and many problematic scenarios and implementing them
 # Week 4
 * I worked with UI and contributed on UI interface allowing more space for other members to work
 * I also looked on the internet for templates we could use for the UI so we can use them later
