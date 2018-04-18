@@ -1,3 +1,8 @@
+# Week 5
+* This week we discused about the chapter 4 of the final document we have to submit.
+* I worked with Use Diagrams on chapter 4 of the draft
+* Based on the User Scenarios and Use Cases I worked on creating the Use Diagrams
+
 # Week 4
 * We had a meeting to discuss further ideas and assign tasks
 * We worked on sketches
