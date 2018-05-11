@@ -28,11 +28,12 @@ _## Week 3 (28/3/2018 - 3/4/2018)_
 
 This week we seperated our tasks because we finished our research phase. 
 We also did the requirements draft 1 paper all together .
-### Product/Service Description :
+ Product/Service Description :
 * Alvi Lika
 * Kris Ferko
 * Rigels Hita
-### Requirements : 
+
+ Requirements : 
 * Jaser Sokoli
 * Neritan Hoxha
 * Ibrahim Pisha
