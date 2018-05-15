@@ -1,5 +1,15 @@
 #  Welcome to the Jaser Sokoli wiki!
 
+## Week 6
+* I finished the code for the Admin at our Project 
+* Also Retouched the UI of the program , still some glitches
+* I seperated the work for whole group 
+* Finished the Meeting report 6
+
+
+***
+
+
 ## Week 5
 * I seperated the work for my team members
 * I worked with User Scenarios (tables) on chapter 4 of the draft
