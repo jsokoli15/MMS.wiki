@@ -1,3 +1,14 @@
+# Week 7
+* This week I was assigned to create ER diagram
+* I did some research about ER diagram
+* After designing ER diagram on paper I sketch on draw.io
+* Participated in the meeting report 
+
+# Week 6
+* I worked with Database because we have encountered some Difficulties at MY SQL
+* I also revised User Scenarios, Use Cases & Use Diagrams
+* Participated in the meeting report
+
 # Week 5
 * This week we discused about the chapter 4 of the final document we have to submit.
 * I worked with Use Diagrams on chapter 4 of the draft
