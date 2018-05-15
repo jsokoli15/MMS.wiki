@@ -1,3 +1,13 @@
+# Week 9
+*During this week's meeting we discussed about our next steps 
+*The team leader assigned me the task of designing the activity & sequence diagrams.
+*Participated in the meeting report
+# Week 8
+*MIDTERMS
+# Week 7
+*During this week's meeting we held a general discussion about the workflow untill now.
+*The team leader assigned me the task of conducting a research on sequence & activity diagrams .
+*Participated in the meeting report
 # Week 6
 * During this week's meeting we discussed our next steps
 * I was tasked by the team leader to work on Chapter Reduction & Mistake Correction.
