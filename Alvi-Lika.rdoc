@@ -1,3 +1,13 @@
+Week 7
+ -This week I was assigned to complete activity diagram.
+ -I did some research about activity diagrams on the internet.
+ -Finished designing on paper and than on draw.io
+ - Submited my done work at the group leader.
+
+Week 6
+ -I finished the code for the Admin at our Project
+ -Also Retouched the UI of the program , still some glitches
+
 Week 5
  -This week we discused about the chapter 4 of the final document we have to submit.
  -I was assigned to complete the second part of the chapter 4 wich were User Scenarios.
