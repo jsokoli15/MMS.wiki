@@ -1,10 +1,20 @@
 #  Welcome to the Jaser Sokoli wiki!
 
+## Week 7
+* I created Activity Diagrams this week 
+* At the end also reducted all the work done by the group
+* Also seperated the work for my group because we have to deliver all diagrams left
+* Finished the meeting Report 7
+
+
+***
+
+
 ## Week 6
 * I finished the code for the Admin at our Project 
 * Also Retouched the UI of the program , still some glitches
 * I seperated the work for whole group 
-* Finished the Meeting report 6
+* Finished the Meeting Report 6
 
 
 ***
