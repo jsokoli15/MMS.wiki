@@ -1,3 +1,12 @@
+#Week 7
+* This week I had to create State Diagram schemas and prepare them in order to submit them
+* Did the last part of chapter 4 and finished many diagrams
+* Also participated in group meeting and helped others
+* Made more research on State Diagrams
+#Week 6
+* I had to do a retouch of the Draft Project
+* Made research on the internet about how to redesign and find the best way to do the draft project
+* Participated in group meetings and gave new ideas on how to further develop the project
 # Week 5
 * Today we gathered and discused about the chapter 4 of the final document that we have to submit
 * I was assigned to complete the third part of the chapter: user cases
