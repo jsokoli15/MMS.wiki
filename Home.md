@@ -1,5 +1,19 @@
 # **Welcome to the MMS wiki!**
 
+_## Week 7 (13.5.2018 - 20.5.2018)_
+
+We had to do All diagrams because we had to submit it on Tuesday .
+* Jaser Sokoli created Activity Diagram
+* Neritan Hoxha created Component Diagram 
+* Rigels Hita created Data Flow Diagram and Sequence Diagram
+* Alvi Lika created Class Diagram
+* Kris Ferko created State Diagram
+* Ibrahim Bisha created  ER Diagram
+
+
+***
+
+
 _## Week 6 (6.5.2018 - 13.5.2018)_
 
 This week we had to work with the program because we are near deadline.
