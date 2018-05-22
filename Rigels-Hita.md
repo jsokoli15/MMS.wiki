@@ -1,3 +1,7 @@
+# Week 10
+* During this week's meeting the team leader assigned me the task of reviewing and making the necessary changes on Data Flow & Sequence Diagrams.
+* I also started working on implementation of the project.
+* Participated in the meeting report.
 # Week 9
 * During this week's meeting we discussed about our next steps 
 * The team leader assigned me the task of designing the activity & sequence diagrams.
