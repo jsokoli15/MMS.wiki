@@ -1,5 +1,17 @@
 # **Welcome to the MMS wiki!**
 
+_## Week 6 (6.5.2018 - 13.5.2018)_
+
+This week we had to work with the program because we are near deadline.
+* Neritan Hoxha did the Project Logo 
+* Kris Ferko did a retouch of the Draft Project
+* Rigels Hita and Ibrahim Pisha finished Project Data Base because we encountered some Difficulties at MY SQL
+* Alvi Lika and Jaser Sokoli finished the code of Admin and created a solid UI of the program.
+
+
+***
+
+
 _## Week 5 (11/4/2018 - 17/4/2018)_
 
 This week we seperated our tasks because we had to submit chapter 4 of the final draft.
