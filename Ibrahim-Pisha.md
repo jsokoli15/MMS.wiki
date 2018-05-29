@@ -1,3 +1,13 @@
+# Week9
+* I did some changes in Database (MYsql)
+* Worked on final draft
+* Participated in the meeting report
+
+
+# Week 8
+* This week I worked coding "Doctor" and "Department"
+* Also worked with final draft
+
 # Week 7
 * This week I was assigned to create ER diagram
 * I did some research about ER diagram
