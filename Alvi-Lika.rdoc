@@ -1,3 +1,11 @@
+Week 9
+ -This week i was assigned  to make the code for the 'Prescription' to be sent automatically to the 'patient'in PDF and in mean time to be printed to the 'secretary'
+ -Fineshed with the coding on this part.
+
+Week 8
+ -I worked on the coding part for the Doctor and the Departament
+ -Also changed activity diagrams based on the professors feedaback
+
 Week 7
  -This week I was assigned to complete activity diagram.
  -I did some research about activity diagrams on the internet.
