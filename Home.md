@@ -1,5 +1,30 @@
 # **Welcome to the MMS wiki!**
 
+_## Week 9 (27.5.2018 -  3.6.2018)_
+
+We have to finish the code (prescription ex) and finish the draft.
+Also to upgrade some things in database.
+Alvi and Rigelsi are going to make the code for the 'Prescription' to be sent automatically to the 'patient'in PDF and in mean time to be printed to the 'secretary' .
+Neritan And Kris are going to finish 	the draft Report .
+Jaser and Ibrahim are going to make some changes to MYsql (database ).
+
+
+***
+
+
+_## Week 8 (20.5.2018 - 27.5.2018)_
+
+In order to finish te program in time, There are some things (like the last diagrams) that we haven't finished them yet .
+We are going to seperete the group in two teams so we can work more eficently .
+Team 1 Jaser Sokoli , Neritan Hoxha , Rigels Hita
+Team 2 Alvi Lika , Ibrahim Pisha , Kris Ferko
+eam 1 is going to do the code for 'Secretary' and 'Patient'.
+Team 2 is going to do the code for 'Doctor' and 'Departments'.
+
+
+***
+
+
 _## Week 7 (13.5.2018 - 20.5.2018)_
 
 We had to do All diagrams because we had to submit it on Tuesday .
