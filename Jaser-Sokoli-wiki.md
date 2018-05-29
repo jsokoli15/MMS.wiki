@@ -1,5 +1,23 @@
 #  Welcome to the Jaser Sokoli wiki!
 
+## Week 9
+* I did some changes in Database (MYsql)
+* Also supervised the work of the group
+* Finished the meeting Report 9
+
+
+***
+
+
+## Week 8
+* I worked coding the 'secretary' and 'patient' 
+* Also worked with the final draft 
+* Finished the meeting Report 8
+
+
+***
+
+
 ## Week 7
 * I created Activity Diagrams this week 
 * At the end also reducted all the work done by the group
