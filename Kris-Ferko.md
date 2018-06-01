@@ -1,3 +1,11 @@
+# Week 9
+* This week i had to finish the draft report and make other changes in the code
+* Discussed with the team leader on whether which step we should take next
+* Finished the last touch-ups on my part of the code
+# Week 8
+* Because of work load we decided to separate the groups in two teams also i became part of team 2
+* Coding "Patient" and "Departments" was our assigned task
+* Participated in meeting reports
 # Week 7
 * This week I had to create State Diagram schemas and prepare them in order to submit them
 * Did the last part of chapter 4 and finished many diagrams
