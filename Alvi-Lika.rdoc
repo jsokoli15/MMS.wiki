@@ -1,3 +1,10 @@
+Week 10
+We have finished the code.
+Also all the diagrams.
+Got the Cd ready for delivery
+Also the Production docomentation.
+The program work perfect and the Team members are happy
+
 Week 9
  -This week i was assigned  to make the code for the 'Prescription' to be sent automatically to the 'patient'in PDF and in mean time to be printed to the 'secretary'
  -Fineshed with the coding on this part.
