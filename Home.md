@@ -1,6 +1,6 @@
 # **Welcome to the MMS wiki!**
 
-_## Week 10 (3.6.2018)_
+### Week 10 (3.6.2018)
 
 * We have finished the code
 * Also all the diagrams.
@@ -12,7 +12,7 @@ _## Week 10 (3.6.2018)_
 ***
 
 
-_## Week 9 (27.5.2018 -  3.6.2018)_
+ ### Week 9 (27.5.2018 -  3.6.2018)
 
 * We have to finish the code (prescription ex) and finish the draft
 * Also to upgrade some things in database
@@ -24,7 +24,7 @@ _## Week 9 (27.5.2018 -  3.6.2018)_
 ***
 
 
-_## Week 8 (20.5.2018 - 27.5.2018)_
+### Week 8 (20.5.2018 - 27.5.2018)
 
 In order to finish te program in time, There are some things (like the last diagrams) that we haven't finished them yet .
 We are going to seperete the group in two teams so we can work more eficently 
@@ -38,7 +38,7 @@ We are going to seperete the group in two teams so we can work more eficently
 ***
 
 
-_## Week 7 (13.5.2018 - 20.5.2018)_
+### Week 7 (13.5.2018 - 20.5.2018)
 
 We had to do All diagrams because we had to submit it on Tuesday .
 * Jaser Sokoli created Activity Diagram
@@ -52,7 +52,7 @@ We had to do All diagrams because we had to submit it on Tuesday .
 ***
 
 
-_## Week 6 (6.5.2018 - 13.5.2018)_
+### Week 6 (6.5.2018 - 13.5.2018)
 
 This week we had to work with the program because we are near deadline
 * Neritan Hoxha did the Project Logo 
@@ -64,7 +64,7 @@ This week we had to work with the program because we are near deadline
 ***
 
 
-_## Week 5 (11/4/2018 - 17/4/2018)_
+### Week 5 (11/4/2018 - 17/4/2018)
 
 This week we seperated our tasks because we had to submit chapter 4 of the final draft
 * User Scenarios (tables) was done by Jaser Sokoli
@@ -77,7 +77,7 @@ This week we seperated our tasks because we had to submit chapter 4 of the final
 ***
 
 
-_## Week 4 (4/4/2018 - 10/4/2018)_
+### Week 4 (4/4/2018 - 10/4/2018)
 
 * This Start making the program database using  some sketches about program UI
 * The type of database should be MySQL 
@@ -88,7 +88,7 @@ _## Week 4 (4/4/2018 - 10/4/2018)_
 ***
 
 
-_## Week 3 (28/3/2018 - 3/4/2018)_
+### Week 3 (28/3/2018 - 3/4/2018)
 
 * This week we seperated our tasks because we finished our research phase.
 * We also did the requirements draft 1 paper all together 
@@ -113,7 +113,7 @@ _## Week 3 (28/3/2018 - 3/4/2018)_
 
 
 
-_## Week 2 (21/3/2018 - 27/3/2018)_
+### Week 2 (21/3/2018 - 27/3/2018)
 
 * This week we discussed about a lot of things about our project. Each member of the group entered the research phase 
 * We started becoming familiar with github .Also we planned our next meeting 
@@ -125,7 +125,7 @@ _## Week 2 (21/3/2018 - 27/3/2018)_
 
 
 
-_## Week 1 (13/3/2018 - 20/3/2018)_
+### Week 1 (13/3/2018 - 20/3/2018)
 
 * This week we discussed about several ideas for medium and large scale management systems and what are we going to do in general because some team members were added. All the team members have their ideas but the best were from Alvi which proposed a medical menagement system and the other from Jaser which proposed a Parking System. After a lot discussion we decidet to choose the medical menagement system project
 * Jaser was choosen as team leader
