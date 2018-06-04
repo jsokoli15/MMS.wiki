@@ -1,3 +1,7 @@
+# Week 10
+* The coding part was finished 
+* Having done all the documentation and looking over again things to find mistakes
+* Preparations for presentation day
 # Week 9
 * This week i had to finish the draft report and make other changes in the code
 * Discussed with the team leader on whether which step we should take next
