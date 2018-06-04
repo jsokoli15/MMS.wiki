@@ -1,6 +1,26 @@
+## Week 9
+
+* This week i was assigned to finish the draft documentation of the project.
+   I had a difficulties but i solved them with the help of my team members.
+* Also attended week meeting .
+
+
+***
+
+
+## Week 8
+
+ This week we have to work with the code because we have to do Pacient and Secretary .
+* Specifically I worked with a part of  Patient Code.
+* Also attended week meeting .
+
+
+***
+
+
 ## Week 7 
 
-This week we have to do the last part of chapter 4 of the draft of all of the proje ct.
+This week we have to do the last part of chapter 4 of the draft of all of the project.
 * I did the Component Diagram 
 * Also designt it in draw.io and send it to Jaser
 * Also helped him do the Activity Diagram 
