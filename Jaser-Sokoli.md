@@ -51,14 +51,15 @@
 ## Week 4 
 * I seperated the work for my team members
 * I worked with CSS,HTML and JS to see what can we use from their technologies to our programs
-* I researched a lot of templates in Bootstrap.
+* I researched a lot of templates in Bootstrap
 * Also worked with database entities  
+* Finished the Meeting Report 4
 
 ***
 
 ## Week 3
 
-* I seperated the work for my team members.
+* I seperated the work for my team members
 * Worked on the third chapter of Draft1 requirements
 * Also finished completely the Draf1 and did it's review
 * Finished the third meeting report
@@ -71,7 +72,7 @@
 * Discussed several things with the members of the project
 * We choose a topic for our project "Medical Management Systems"(Alvi Lika's idea)
 * Research phase began
-* Finished the second meeting report.
+* Finished the second meeting report
 
 ***
 
@@ -80,5 +81,5 @@
 * Created the communication channels
 * Brainstorming for the Project
 * I was elected Team Leader
-* Finished the first meeting report.
+* Finished the first meeting report
 
