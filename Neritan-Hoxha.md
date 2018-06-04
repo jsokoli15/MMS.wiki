@@ -10,7 +10,7 @@
 
 ## Week 9
 
-* This week i was assigned to finish the draft documentation of the project.
+* This week i was assigned to finish the draft documentation of the project.(appendix , screenshot....etc)
    I had a difficulties but i solved them with the help of my team members.
 * Also attended week meeting .
 
@@ -42,7 +42,7 @@ This week we have to do the last part of chapter 4 of the draft of all of the pr
 ## Week 6
 
 This week we worked with the program.
-* I was tasked to work with Database
+* I was tasked to work with Database so I only did the sketches of what we are going to enter in Database.
 * Also did the our program (MMS) logo 
 
 
@@ -61,7 +61,6 @@ This week we have to do chapter 4 of the draft of all of the project .
 
 ## Week 4
 
-* I worked with UI and created so basic sketches for UI
 * I researched a lot of templates in internet so UI can be easy to use 
 * Also worked with database entities and I think we finished it for some basic ideas
 
