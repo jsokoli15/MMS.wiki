@@ -1,3 +1,13 @@
+## Week 10
+
+* We have finished the code
+* Also all the diagrams.
+* Got the Cd ready for delivery 
+* Also the Production docomentation.
+* The program work perfect and the Team members are happy
+
+
+
 ## Week 9
 
 * This week i was assigned to finish the draft documentation of the project.
