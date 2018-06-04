@@ -1,5 +1,17 @@
 # **Welcome to the MMS wiki!**
 
+_## Week 10 (3.6.2018)_
+
+We have finished the code. 
+Also all the diagrams.
+Got the Cd ready for delivery .
+Also the Production docomentation.
+The program work perfect and the Team members are happy.
+
+
+***
+
+
 _## Week 9 (27.5.2018 -  3.6.2018)_
 
 We have to finish the code (prescription ex) and finish the draft.
