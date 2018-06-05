@@ -1,4 +1,10 @@
-# Week9
+# Week 10
+* We have finished the code.
+* Also all the diagrams.
+* Also the Production docomentation.
+* Preparations for presentation day.
+
+# Week 9
 * I did some changes in Database (MYsql)
 * Worked on final draft
 * Participated in the meeting report
