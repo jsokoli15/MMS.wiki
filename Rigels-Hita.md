@@ -1,3 +1,7 @@
+# Week 12
+* The coding part was finished. 
+* Having done all the documentation and looking over again things to find mistakes. 
+* Preparations for presentation day. 
 # Week 11
 * During this week's meeting Jaser (our team leader) assigned me & Alvi the task of working on the code for the 'Prescription' to be sent automatically to the 'Patient' in PDF and in meantime to be printed to the 'Secretary'
 * Contributed in the meeting report.
