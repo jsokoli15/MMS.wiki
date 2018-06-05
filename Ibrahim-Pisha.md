@@ -40,12 +40,7 @@
 # Week 3
 * I worked front end in our MMS project
 * Worked on third chapter Requirements
-* User Interface Requirements:
-   * Different screen resolutions  and apperance based on devices
-   * Receive native push notifications in real time
-   * Sliding navigation drawer for the product
-   * Static navigation drawer for the web page
-   * Responsive simple design 
+
 
 # Week 2
 * Discussed several things with the members of the project
